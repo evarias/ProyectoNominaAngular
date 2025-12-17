@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="6347d657-c8d3-4a85-95b6-86129c1b3c6e" />
+  <Project Path="DL/DL.csproj" />
+  <Project Path="ML/ML.csproj" />
+  <Project Path="PL/pl.client/pl.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="PL/PL.Server/PL.Server.csproj" />
+</Solution>
